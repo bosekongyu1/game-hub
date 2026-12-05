@@ -1,10 +1,6 @@
 # game-hub
 
-A personal index of my game projects, prototypes, and experiments.
-
-## About
-
-I use this repository to keep track of game ideas and the decisions behind them. Each game’s code belongs in its own repository.
+I’m an indie developer making small games. My first project here is a casual mini-game for WeChat.
 
 ## Projects
 
@@ -12,32 +8,41 @@ I use this repository to keep track of game ideas and the decisions behind them.
 
 **In design / prototyping** · Unpublished
 
-My first project is a casual WeChat mini-game. I’m still choosing a concept and working out what to test in the first playable prototype.
+I’m choosing a concept from my [shortlist](records/selection.md). For the first playable prototype, I want to find out whether someone can figure out what to do without my help and whether they choose to play again.
+
+The [project brief template](records/charter-template.md) includes a place to define what a successful test would look like and when to set the idea aside.
 
 ## Workflow
 
-I design the game and set the goals for each prototype. Several AI tools help me write code and draft content. I test the results against those goals and decide which changes to accept.
+I design the game and decide what each prototype needs to test. I use several AI tools to help write code and draft content. I review their suggestions, test the changes against the design, and decide what to keep.
 
 ## Roadmap
 
-- Choose a casual game concept and write down the main question the prototype should answer.
-- Build a small playable version to test that idea.
-- Watch people try it and note where they get stuck.
-- Revise the prototype and document what changed and why.
+1. Choose one concept and complete its project brief.
+2. Build a playable prototype around the simplest version of the idea.
+3. Watch people try it and record where they hesitate or ask for help.
+4. Use those observations to revise the design or try a different concept.
 
-## Repository guide
+## About
 
-- [Prototypes](prototypes/) — What each prototype tests and where to try it.
-- [Design notes](docs/) — Design decisions and development logs.
-- [Experiments](experiments/) — Focused tests, observations, and conclusions.
-- [Records](records/) — Project selection notes and the project brief template.
-- [Templates](templates/) — Shared files for new game repositories.
+Each game’s code belongs in its own repository. This hub is where I track design decisions, link to prototypes, and record what I learn from testing.
+
+| Folder | Purpose |
+| --- | --- |
+| [Prototypes](prototypes/) | What each playable version tests, with links when available |
+| [Design notes](docs/) | Design decisions, open questions, and development logs |
+| [Experiments](experiments/) | What changed between tests and what I learned |
+| [Records](records/) | Concept selection and project briefs |
+| [Templates](templates/) | Shared starting files for individual game repositories |
 
 ## About the author
 
 I’m a software engineering student and indie developer. I’ve also published AI skills on WorkBuddy.
 
 ---
+
+<details>
+<summary>项目管理记录（中文）· 已立项游戏索引与开仓清单</summary>
 
 ## 已立项游戏索引
 
@@ -61,3 +66,5 @@ I’m a software engineering student and indie developer. I’ve also published 
 4. 在上面的索引表加一行，链到新仓。
 5. 给新仓打 topic：平台一个（如 `wechat-minigame`），阶段一个（如 `prototype`）。阶段变了同步改 topic 和索引状态。
 6. 复制 `records/charter-template.md` 为 `records/charter-<游戏名>.md` 并填写。
+
+</details>
