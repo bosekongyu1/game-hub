@@ -1,8 +1,45 @@
 # game-hub
 
-小游戏总索引仓。这里不放游戏代码，只放索引、共用模板、选品与立项记录。
+A personal index of my game projects, prototypes, and experiments.
 
-## 游戏索引
+## About
+
+I use this repository to keep track of game ideas and the decisions behind them. Each game’s code belongs in its own repository.
+
+## Projects
+
+### WeChat mini-game
+
+**In design / prototyping** · Unpublished
+
+My first project is a casual WeChat mini-game. I’m still choosing a concept and working out what to test in the first playable prototype.
+
+## Workflow
+
+I design the game and set the goals for each prototype. Several AI tools help me write code and draft content. I test the results against those goals and decide which changes to accept.
+
+## Roadmap
+
+- Choose a casual game concept and write down the main question the prototype should answer.
+- Build a small playable version to test that idea.
+- Watch people try it and note where they get stuck.
+- Revise the prototype and document what changed and why.
+
+## Repository guide
+
+- [Prototypes](prototypes/) — What each prototype tests and where to try it.
+- [Design notes](docs/) — Design decisions and development logs.
+- [Experiments](experiments/) — Focused tests, observations, and conclusions.
+- [Records](records/) — Project selection notes and the project brief template.
+- [Templates](templates/) — Shared files for new game repositories.
+
+## About the author
+
+I’m a software engineering student and indie developer. I’ve also published AI skills on WorkBuddy.
+
+---
+
+## 已立项游戏索引
 
 状态取值：`验证中`（网页原型）／`开发中`／`已上线`／`暂停`／`放弃`
 
