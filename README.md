@@ -12,6 +12,15 @@ I’m choosing a concept from my [shortlist](records/selection.md). For the firs
 
 The [project brief template](records/charter-template.md) includes a place to define what a successful test would look like and when to set the idea aside.
 
+### Starry Chess
+
+**In development** · Playable web prototype
+
+3D chess where every piece has its own action timeline — no turns. Full standard rules on an
+animated night-sky board; pawns and knights act often, queens and kings rarely.
+
+Repository: [bosekongyu1/starry-chess](https://github.com/bosekongyu1/starry-chess)
+
 ## Workflow
 
 I design the game and decide what each prototype needs to test. I use several AI tools to help write code and draft content. I review their suggestions, test the changes against the design, and decide what to keep.
@@ -50,7 +59,7 @@ I’m a software engineering student and indie developer. I’ve also published 
 
 | 名字 | 状态 | 仓库 | 平台 |
 |---|---|---|---|
-| （尚无立项） | — | — | — |
+| 星夜弈 / Starry Chess | 验证中（网页原型） | https://github.com/bosekongyu1/starry-chess | Web |
 
 ## 目录
 
