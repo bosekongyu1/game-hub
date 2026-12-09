@@ -14,10 +14,11 @@ The [project brief template](records/charter-template.md) includes a place to de
 
 ### Starry Chess
 
-**Live — v1.5.1** · Playable in the browser
+**Live — v1.5.2** · Playable in the browser
 
 3D chess where every piece has its own action timeline — no turns. Full standard rules on the real
-4096 px *Starry Night* scan, whose paint flows along its own brushstrokes, with a free 360° camera.
+4096 px *Starry Night* scan, whose paint flows along its own brushstrokes. The sky stays pinned to the
+screen while the board orbits freely — 360° around, 8°–85° up and down.
 Five expedition nights, twelve lessons, ten languages.
 
 Play: [bosekongyu1.github.io/starry-chess](https://bosekongyu1.github.io/starry-chess/) ·
@@ -61,7 +62,7 @@ I’m a software engineering student and indie developer. I’ve also published 
 
 | 名字 | 状态 | 仓库 | 平台 |
 |---|---|---|---|
-| 星夜弈 / Starry Chess | 已上线（v1.5.1） | https://github.com/bosekongyu1/starry-chess | Web |
+| 星夜弈 / Starry Chess | 已上线（v1.5.2） | https://github.com/bosekongyu1/starry-chess | Web |
 
 ## 目录
 
